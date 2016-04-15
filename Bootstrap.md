@@ -8,7 +8,7 @@ In order to add [Bootstrap](http://getbootstrap.com/), just CSS, do the followin
 
 2. Go to `app.js` and import font awesome:
 
-        import 'bootstrap/dist/css/bootstrap-theme.min.css';
+        import 'bootstrap/dist/css/bootstrap.min.css';
 
 3. Done.
 
