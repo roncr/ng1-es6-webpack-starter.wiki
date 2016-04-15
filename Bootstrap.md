@@ -1,6 +1,6 @@
-#Addinng Bootstrap
+#Adding Bootstrap
 
-In order to add [Bootstrap](http://getbootstrap.com/), do the following:
+In order to add [Bootstrap](http://getbootstrap.com/), just CSS, do the following:
 
 1. Download bootstrap:
 
