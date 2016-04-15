@@ -1,4 +1,4 @@
-#Addinng Font Awesome
+#Adding Font Awesome
 
 In order to add [Font Awesome](http://fortawesome.github.io/Font-Awesome/), do the following:
 
