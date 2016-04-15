@@ -13,7 +13,7 @@ In order to add [Font Awesome](http://fortawesome.github.io/Font-Awesome/), do t
 3. Done. Now go to the HTML and add any icon:
 
         //index.html
-       <i class="fa fa-code" aria-hidden="true"></i>
+        <i class="fa fa-code" aria-hidden="true"></i>
 
 
 ## Troubleshooting
